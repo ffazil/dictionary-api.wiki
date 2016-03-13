@@ -10,6 +10,10 @@ county: WHERE `feature code` = 'ADM2' AND `province`.`admin1 code` = `county`.`a
 
 zone: WHERE `province`.`admin1 code` = `zone`.`admin1 code` AND `county`.`admin2 code` = `zone`.`admin2 code` AND `feature code` LIKE 'PPL%' AND `feature code` NOT IN ('PPLH', 'PPLQ', 'PPLW');
 
+PPLH = historical place
+PPLQ = Abandoned place
+PPLW = destroyed place
+
 Zip: (check link http://www.geonames.org/export/web-services.html)
 Url	»	api.geonames.org/postalCodeSearch?
 Result	»	returns a list of postal codes and places for the placename/postalcode query as xml document 
